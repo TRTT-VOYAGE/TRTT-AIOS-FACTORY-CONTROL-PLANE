@@ -1,4 +1,4 @@
-# TRTT-AIOS-FACTORY-CONTROL-PLANE
+# TRTT AIOS Factory Control Plane
 
 ---
 
